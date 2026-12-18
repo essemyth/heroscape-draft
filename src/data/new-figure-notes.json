@@ -98,5 +98,17 @@
       "Strong stats for 30 points, with Attack 3, Defense 4, Life 3 and Stealth Flying."
     ],
     "watchOut": "Ewashia, Heirloom and Erevan are Wizards, but none of their non-attack powers use clear sight, so for now Eyes in the Sky only does much for Sudema."
+  },
+  "eel-and-ffuoh": {
+    "writtenAt": "2026-12-18",
+    "summary": "A 155-point Huge pirate monster that gets two attacks a turn: a hard melee hit, then a ranged shot.",
+    "brings": [
+      "Mobile Gunner Special Attack: after its normal Attack 5, it can fire a Range 5, Attack 4 shot, even while engaged. No other figure in your pool gets a normal attack plus a ranged special attack on the same turn.",
+      "The only Huge hero in your pool with a ranged option. Every other Huge hero from 120 to 190 points (Krug, Shurrak, Moltenclaw, Kha-Re-Ga and others) is melee-only.",
+      "Sturdy for its cost, with Life 8 and Defense 4. Krug is the only other Huge hero in the pool with 8 Life.",
+      "A Pirate, so Bok-Bur-Na's Intimidate gives Small and Medium targets within 3 spaces of Bok −1 Defense against both of its attacks. Killian Vane III is the only other Pirate in the pool.",
+      "A third Volarak figure, alongside Blink Dawson and Cainak. Swim also lets it cross water without stopping."
+    ],
+    "watchOut": "Out of Control: at 4 or more wounds it loses the ranged shot and must attack every adjacent figure, including your own. Adjacent healers like Kelda and Rhogar are risky, because they have to stand next to it. Sonlen can heal it from 4 spaces away."
   }
 }

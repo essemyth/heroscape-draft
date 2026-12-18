@@ -45,7 +45,7 @@ for (const m of page.matchAll(unitRe)) {
 // HeroScape Helper names versions by set, e.g. "Raelin the Kyrie Warrior (SotM)";
 // heroscape.org numbers them, e.g. "Raelin the Kyrie Warrior (2.0)". Match on the base
 // name, then break ties with cost and stats.
-const baseName = (name) => name.toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z0-9]/g, '')
+const baseName = (name) => name.toLowerCase().replace(/&/g, 'and').replace(/\(.*?\)/g, '').replace(/[^a-z0-9]/g, '')
 const { units } = JSON.parse(await readFile(unitsFile, 'utf8'))
 
 function findUnit(hsh) {
